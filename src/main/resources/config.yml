@@ -1,0 +1,67 @@
+
+recipes:
+
+  # Обработка древесины
+  stripped-logs:
+    enabled: true
+    amount: 1
+
+  stripped-wood:
+    enabled: true
+    amount: 1
+
+  # Доски из обычных и обтёсанных брёвен, древесины, стеблей и гиф
+  planks:
+    enabled: true
+    amount: 4
+
+  # Деревянные блоки
+  stairs:
+    enabled: true
+    amount: 1
+
+  slabs:
+    enabled: true
+    amount: 2
+
+  fences:
+    enabled: true
+    amount: 1
+
+  fence-gates:
+    enabled: true
+    amount: 1
+
+  doors:
+    enabled: true
+    amount: 1
+
+  trapdoors:
+    enabled: true
+    amount: 1
+
+  signs:
+    enabled: true
+    amount: 1
+
+  shelves:
+    enabled: true
+    amount: 1
+
+  # Бетон
+  concrete-stairs:
+    enabled: true
+    amount: 1
+
+  concrete-slabs:
+    enabled: true
+    amount: 2
+
+  # Шерсть
+  wool-stairs:
+    enabled: true
+    amount: 1
+
+  wool-slabs:
+    enabled: true
+    amount: 2

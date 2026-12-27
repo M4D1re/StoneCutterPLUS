@@ -1,0 +1,7 @@
+name: WoodCutter
+version: 1.3.2
+main: ru.stonecutter.woodcutter.WoodCutterPlugin
+api-version: '26.3'
+author: StoneCutter
+description: Wooden recipes for the stonecutter
+load: POSTWORLD
